@@ -2,3 +2,11 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
+
+# polymarket-copytrader: never commit secrets, local state, or runtime logs
+polymarket-copytrader/.env
+polymarket-copytrader/data/
+polymarket-copytrader/logs/
+*.db
+*.sqlite
+*.sqlite3
